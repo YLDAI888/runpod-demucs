@@ -1,0 +1,7 @@
+runpod>=1.7.0
+demucs>=4.0.1
+torch>=2.1.0
+torchaudio>=2.1.0
+soundfile>=0.12.1
+numpy<2.0
+requests>=2.31.0
